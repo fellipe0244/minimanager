@@ -29,10 +29,3 @@ O **Consumo Win** é um monitor de hardware leve, elegante e altamente personali
 
 ## Versoes de Download:
 https://github.com/fellipe0244/minimanager/releases/tag/releases
-ConsumoWin/
-│
-├── monitor.py                 # Código principal da aplicação
-├── icon.ico                   # Ícone do programa (Bandeja e .exe)
-├── config.json                # Ficheiro gerado automaticamente com as configurações
-└── affter/                    # Pasta de ficheiros de áudio
-    └── Critical error.wav     # Som de alerta (formato WAV)
